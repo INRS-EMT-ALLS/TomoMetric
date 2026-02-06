@@ -1,2 +1,2 @@
 # TomoMetric
-CNN-based no reference image quality metric for Computed Tomography
+CNN-based no reference image quality metric for Computed Tomography 
